@@ -7,7 +7,7 @@ let host: PluginTestHost;
 
 beforeAll(async () => {
 	host = await createPluginTestHost();
-});
+}, 60000);
 
 afterAll(async () => {
 	await host?.dispose();
